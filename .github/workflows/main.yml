@@ -1,6 +1,8 @@
 name: RDP
 
-on:
+on:permissions:
+  contents: read
+  actions: read
   workflow_dispatch:
 
 jobs:
